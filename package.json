@@ -1,0 +1,24 @@
+{
+  "name": "medical-order-closed-loop-tracker",
+  "version": "1.0.0",
+  "description": "医嘱闭环断点地图 - 自动检测HIS医嘱系统中从开医嘱到病历记录的全链路断点，生成断点地图和AI归因报告",
+  "main": "src/cli/index.js",
+  "bin": {
+    "molc": "./src/cli/index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "medical",
+    "his",
+    "order-tracking",
+    "breakpoint-detection",
+    "hospital"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0"
+  }
+}

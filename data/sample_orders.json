@@ -1,0 +1,5412 @@
+[
+  {
+    "patient_id": "PAT000007",
+    "order_id": "MED202603300007",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-28T01:57:31.350664",
+    "department": "心内科",
+    "executor": "护士站A"
+  },
+  {
+    "patient_id": "PAT000225",
+    "order_id": "IMG202603300026",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-23T15:57:31.350664",
+    "updated_at": "2026-03-24T00:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000103",
+    "order_id": "LAB202603300004",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-26T05:57:31.350664",
+    "updated_at": "2026-03-26T06:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000012",
+    "order_id": "MED202603300012",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-27T14:57:31.350664",
+    "updated_at": "2026-03-27T15:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000105",
+    "order_id": "LAB202603300006",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-26T14:57:31.350664",
+    "updated_at": "2026-03-26T21:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000108",
+    "order_id": "LAB202603300009",
+    "order_type": "LAB",
+    "order_status": "检验",
+    "created_at": "2026-03-27T03:57:31.350664",
+    "updated_at": "2026-03-27T21:57:31.350664",
+    "department": "呼吸内科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000115",
+    "order_id": "LAB202603300016",
+    "order_type": "LAB",
+    "order_status": "送检",
+    "created_at": "2026-03-26T13:57:31.350664",
+    "updated_at": "2026-03-26T22:57:31.350664",
+    "department": "骨科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000205",
+    "order_id": "IMG202603300006",
+    "order_type": "IMAGING",
+    "order_status": "病历记录",
+    "created_at": "2026-03-28T04:57:31.350664",
+    "updated_at": "2026-03-29T05:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000111",
+    "order_id": "LAB202603300012",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-28T09:57:31.350664",
+    "updated_at": "2026-03-28T12:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000130",
+    "order_id": "LAB202603300031",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T18:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000127",
+    "order_id": "LAB202603300028",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T22:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000015",
+    "order_id": "MED202603300015",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-25T08:57:31.350664",
+    "updated_at": "2026-03-25T21:57:31.350664",
+    "department": "神经内科",
+    "executor": "护士站A"
+  },
+  {
+    "patient_id": "PAT000131",
+    "order_id": "LAB202603300032",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T18:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000111",
+    "order_id": "LAB202603300012",
+    "order_type": "LAB",
+    "order_status": "送检",
+    "created_at": "2026-03-28T09:57:31.350664",
+    "updated_at": "2026-03-28T19:57:31.350664",
+    "department": "心内科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000012",
+    "order_id": "MED202603300012",
+    "order_type": "MEDICATION",
+    "order_status": "护士执行",
+    "created_at": "2026-03-27T14:57:31.350664",
+    "updated_at": "2026-03-28T01:57:31.350664",
+    "department": "急诊科",
+    "executor": "护士站A"
+  },
+  {
+    "patient_id": "PAT000023",
+    "order_id": "MED202603300023",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T21:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000214",
+    "order_id": "IMG202603300015",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-29T12:57:31.350664",
+    "department": "神经内科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000216",
+    "order_id": "IMG202603300017",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-29T12:57:31.350664",
+    "updated_at": "2026-03-30T00:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000205",
+    "order_id": "IMG202603300006",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-28T04:57:31.350664",
+    "updated_at": "2026-03-28T12:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000200",
+    "order_id": "IMG202603300001",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-25T05:57:31.350664",
+    "updated_at": "2026-03-26T00:57:31.350664",
+    "department": "儿科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000124",
+    "order_id": "LAB202603300025",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-24T15:57:31.350664",
+    "updated_at": "2026-03-24T18:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000109",
+    "order_id": "LAB202603300010",
+    "order_type": "LAB",
+    "order_status": "病历记录",
+    "created_at": "2026-03-27T03:57:31.350664",
+    "updated_at": "2026-03-27T20:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000013",
+    "order_id": "MED202603300013",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-29T10:57:31.350664",
+    "updated_at": "2026-03-29T20:57:31.350664",
+    "department": "妇产科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000014",
+    "order_id": "MED202603300014",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-28T06:57:31.350664",
+    "updated_at": "2026-03-28T14:57:31.350664",
+    "department": "骨科",
+    "executor": "检验科"
+  },
+  {
+    "patient_id": "PAT000101",
+    "order_id": "LAB202603300002",
+    "order_type": "LAB",
+    "order_status": "送检",
+    "created_at": "2026-03-25T10:57:31.350664",
+    "updated_at": "2026-03-25T23:57:31.350664",
+    "department": "急诊科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000026",
+    "order_id": "MED202603300026",
+    "order_type": "MEDICATION",
+    "order_status": "护士执行",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T22:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000237",
+    "order_id": "IMG202603300038",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T16:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000225",
+    "order_id": "IMG202603300026",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-23T15:57:31.350664",
+    "updated_at": "2026-03-26T00:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000104",
+    "order_id": "LAB202603300005",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-28T14:57:31.350664",
+    "updated_at": "2026-03-28T22:57:31.350664",
+    "department": "神经内科",
+    "executor": "手术室"
+  },
+  {
+    "patient_id": "PAT000022",
+    "order_id": "MED202603300022",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-27T03:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000106",
+    "order_id": "LAB202603300007",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T18:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000223",
+    "order_id": "IMG202603300024",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-28T00:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000227",
+    "order_id": "IMG202603300028",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T21:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000123",
+    "order_id": "LAB202603300024",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-23T15:57:31.350664",
+    "updated_at": "2026-03-23T16:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000105",
+    "order_id": "LAB202603300006",
+    "order_type": "LAB",
+    "order_status": "病历记录",
+    "created_at": "2026-03-26T14:57:31.350664",
+    "updated_at": "2026-03-27T12:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000004",
+    "order_id": "MED202603300004",
+    "order_type": "MEDICATION",
+    "order_status": "病历记录",
+    "created_at": "2026-03-27T07:57:31.350664",
+    "updated_at": "2026-03-27T21:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000001",
+    "order_id": "MED202603300001",
+    "order_type": "MEDICATION",
+    "order_status": "护士执行",
+    "created_at": "2026-03-29T14:57:31.350664",
+    "updated_at": "2026-03-30T04:57:31.350664",
+    "department": "消化内科",
+    "executor": "影像科"
+  },
+  {
+    "patient_id": "PAT000107",
+    "order_id": "LAB202603300008",
+    "order_type": "LAB",
+    "order_status": "病历记录",
+    "created_at": "2026-03-27T10:57:31.350664",
+    "updated_at": "2026-03-28T04:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000212",
+    "order_id": "IMG202603300013",
+    "order_type": "IMAGING",
+    "order_status": "病历记录",
+    "created_at": "2026-03-29T12:57:31.350664",
+    "updated_at": "2026-03-30T21:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000225",
+    "order_id": "IMG202603300026",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-23T15:57:31.350664",
+    "updated_at": "2026-03-23T17:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000017",
+    "order_id": "MED202603300017",
+    "order_type": "MEDICATION",
+    "order_status": "护士执行",
+    "created_at": "2026-03-25T14:57:31.350664",
+    "updated_at": "2026-03-26T02:57:31.350664",
+    "department": "消化内科",
+    "executor": "手术室"
+  },
+  {
+    "patient_id": "PAT000016",
+    "order_id": "MED202603300016",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-25T03:57:31.350664",
+    "updated_at": "2026-03-25T07:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000211",
+    "order_id": "IMG202603300012",
+    "order_type": "IMAGING",
+    "order_status": "病历记录",
+    "created_at": "2026-03-26T13:57:31.350664",
+    "updated_at": "2026-03-27T22:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000029",
+    "order_id": "MED202603300029",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T16:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000212",
+    "order_id": "IMG202603300013",
+    "order_type": "IMAGING",
+    "order_status": "出报告",
+    "created_at": "2026-03-29T12:57:31.350664",
+    "updated_at": "2026-03-30T15:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000206",
+    "order_id": "IMG202603300007",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-25T09:57:31.350664",
+    "updated_at": "2026-03-25T15:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000222",
+    "order_id": "IMG202603300023",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-20T15:57:31.350664",
+    "updated_at": "2026-03-21T00:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000109",
+    "order_id": "LAB202603300010",
+    "order_type": "LAB",
+    "order_status": "检验",
+    "created_at": "2026-03-27T03:57:31.350664",
+    "updated_at": "2026-03-27T12:57:31.350664",
+    "department": "心内科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000002",
+    "order_id": "MED202603300002",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-25T13:57:31.350664",
+    "updated_at": "2026-03-26T01:57:31.350664",
+    "department": "神经内科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000201",
+    "order_id": "IMG202603300002",
+    "order_type": "IMAGING",
+    "order_status": "病历记录",
+    "created_at": "2026-03-27T08:57:31.350664",
+    "updated_at": "2026-03-28T10:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000116",
+    "order_id": "LAB202603300017",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-29T09:57:31.350664",
+    "updated_at": "2026-03-29T10:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000129",
+    "order_id": "LAB202603300030",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-25T22:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000106",
+    "order_id": "LAB202603300007",
+    "order_type": "LAB",
+    "order_status": "审核报告",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-27T03:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000107",
+    "order_id": "LAB202603300008",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-27T10:57:31.350664",
+    "updated_at": "2026-03-28T01:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000130",
+    "order_id": "LAB202603300031",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T22:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000207",
+    "order_id": "IMG202603300008",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-27T09:57:31.350664",
+    "updated_at": "2026-03-27T22:57:31.350664",
+    "department": "呼吸内科",
+    "executor": "影像科"
+  },
+  {
+    "patient_id": "PAT000014",
+    "order_id": "MED202603300014",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-28T06:57:31.350664",
+    "updated_at": "2026-03-28T12:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000112",
+    "order_id": "LAB202603300013",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-25T12:57:31.350664",
+    "updated_at": "2026-03-25T20:57:31.350664",
+    "department": "儿科",
+    "executor": "手术室"
+  },
+  {
+    "patient_id": "PAT000001",
+    "order_id": "MED202603300001",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-29T14:57:31.350664",
+    "updated_at": "2026-03-29T20:57:31.350664",
+    "department": "消化内科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000237",
+    "order_id": "IMG202603300038",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-27T04:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000131",
+    "order_id": "LAB202603300032",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T22:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000116",
+    "order_id": "LAB202603300017",
+    "order_type": "LAB",
+    "order_status": "审核报告",
+    "created_at": "2026-03-29T09:57:31.350664",
+    "updated_at": "2026-03-29T20:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000007",
+    "order_id": "MED202603300007",
+    "order_type": "MEDICATION",
+    "order_status": "护士执行",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-28T04:57:31.350664",
+    "department": "心内科",
+    "executor": "影像科"
+  },
+  {
+    "patient_id": "PAT000231",
+    "order_id": "IMG202603300032",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T21:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000111",
+    "order_id": "LAB202603300012",
+    "order_type": "LAB",
+    "order_status": "病历记录",
+    "created_at": "2026-03-28T09:57:31.350664",
+    "updated_at": "2026-03-29T05:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000126",
+    "order_id": "LAB202603300027",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T18:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000003",
+    "order_id": "MED202603300003",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-29T10:57:31.350664",
+    "updated_at": "2026-03-29T20:57:31.350664",
+    "department": "儿科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000105",
+    "order_id": "LAB202603300006",
+    "order_type": "LAB",
+    "order_status": "检验",
+    "created_at": "2026-03-26T14:57:31.350664",
+    "updated_at": "2026-03-27T05:57:31.350664",
+    "department": "呼吸内科",
+    "executor": "护士站A"
+  },
+  {
+    "patient_id": "PAT000200",
+    "order_id": "IMG202603300001",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-25T05:57:31.350664",
+    "updated_at": "2026-03-25T07:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000002",
+    "order_id": "MED202603300002",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-25T13:57:31.350664",
+    "updated_at": "2026-03-25T21:57:31.350664",
+    "department": "神经内科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000134",
+    "order_id": "LAB202603300035",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T19:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000224",
+    "order_id": "IMG202603300025",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-20T15:57:31.350664",
+    "updated_at": "2026-03-23T00:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000106",
+    "order_id": "LAB202603300007",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-27T01:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000114",
+    "order_id": "LAB202603300015",
+    "order_type": "LAB",
+    "order_status": "审核报告",
+    "created_at": "2026-03-28T07:57:31.350664",
+    "updated_at": "2026-03-29T02:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000009",
+    "order_id": "MED202603300009",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-25T20:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000025",
+    "order_id": "MED202603300025",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-27T18:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000216",
+    "order_id": "IMG202603300017",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-29T12:57:31.350664",
+    "updated_at": "2026-03-29T16:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000033",
+    "order_id": "MED202603300033",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T21:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000206",
+    "order_id": "IMG202603300007",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-25T09:57:31.350664",
+    "updated_at": "2026-03-25T21:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000135",
+    "order_id": "LAB202603300036",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T19:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000200",
+    "order_id": "IMG202603300001",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-25T05:57:31.350664",
+    "updated_at": "2026-03-25T20:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000107",
+    "order_id": "LAB202603300008",
+    "order_type": "LAB",
+    "order_status": "送检",
+    "created_at": "2026-03-27T10:57:31.350664",
+    "updated_at": "2026-03-27T21:57:31.350664",
+    "department": "妇产科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000130",
+    "order_id": "LAB202603300031",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T16:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000012",
+    "order_id": "MED202603300012",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-27T14:57:31.350664",
+    "updated_at": "2026-03-27T21:57:31.350664",
+    "department": "急诊科",
+    "executor": "手术室"
+  },
+  {
+    "patient_id": "PAT000108",
+    "order_id": "LAB202603300009",
+    "order_type": "LAB",
+    "order_status": "送检",
+    "created_at": "2026-03-27T03:57:31.350664",
+    "updated_at": "2026-03-27T15:57:31.350664",
+    "department": "呼吸内科",
+    "executor": "护士站A"
+  },
+  {
+    "patient_id": "PAT000103",
+    "order_id": "LAB202603300004",
+    "order_type": "LAB",
+    "order_status": "审核报告",
+    "created_at": "2026-03-26T05:57:31.350664",
+    "updated_at": "2026-03-27T00:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000113",
+    "order_id": "LAB202603300014",
+    "order_type": "LAB",
+    "order_status": "审核报告",
+    "created_at": "2026-03-27T07:57:31.350664",
+    "updated_at": "2026-03-27T21:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000108",
+    "order_id": "LAB202603300009",
+    "order_type": "LAB",
+    "order_status": "病历记录",
+    "created_at": "2026-03-27T03:57:31.350664",
+    "updated_at": "2026-03-28T02:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000100",
+    "order_id": "LAB202603300001",
+    "order_type": "LAB",
+    "order_status": "送检",
+    "created_at": "2026-03-25T05:57:31.350664",
+    "updated_at": "2026-03-25T14:57:31.350664",
+    "department": "神经内科",
+    "executor": "检验科"
+  },
+  {
+    "patient_id": "PAT000013",
+    "order_id": "MED202603300013",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-29T10:57:31.350664",
+    "updated_at": "2026-03-29T14:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000128",
+    "order_id": "LAB202603300029",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T16:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000033",
+    "order_id": "MED202603300033",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T22:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000230",
+    "order_id": "IMG202603300031",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T16:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000104",
+    "order_id": "LAB202603300005",
+    "order_type": "LAB",
+    "order_status": "审核报告",
+    "created_at": "2026-03-28T14:57:31.350664",
+    "updated_at": "2026-03-29T02:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000001",
+    "order_id": "MED202603300001",
+    "order_type": "MEDICATION",
+    "order_status": "病历记录",
+    "created_at": "2026-03-29T14:57:31.350664",
+    "updated_at": "2026-03-30T06:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000014",
+    "order_id": "MED202603300014",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-28T06:57:31.350664",
+    "updated_at": "2026-03-28T13:57:31.350664",
+    "department": "骨科",
+    "executor": "影像科"
+  },
+  {
+    "patient_id": "PAT000213",
+    "order_id": "IMG202603300014",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-27T13:57:31.350664",
+    "updated_at": "2026-03-27T22:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000200",
+    "order_id": "IMG202603300001",
+    "order_type": "IMAGING",
+    "order_status": "病历记录",
+    "created_at": "2026-03-25T05:57:31.350664",
+    "updated_at": "2026-03-26T07:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000112",
+    "order_id": "LAB202603300013",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-25T12:57:31.350664",
+    "updated_at": "2026-03-25T17:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000113",
+    "order_id": "LAB202603300014",
+    "order_type": "LAB",
+    "order_status": "检验",
+    "created_at": "2026-03-27T07:57:31.350664",
+    "updated_at": "2026-03-27T19:57:31.350664",
+    "department": "心内科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000213",
+    "order_id": "IMG202603300014",
+    "order_type": "IMAGING",
+    "order_status": "病历记录",
+    "created_at": "2026-03-27T13:57:31.350664",
+    "updated_at": "2026-03-29T01:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000128",
+    "order_id": "LAB202603300029",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T19:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000233",
+    "order_id": "IMG202603300034",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-25T16:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000029",
+    "order_id": "MED202603300029",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T18:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000122",
+    "order_id": "LAB202603300023",
+    "order_type": "LAB",
+    "order_status": "送检",
+    "created_at": "2026-03-23T15:57:31.350664",
+    "updated_at": "2026-03-24T08:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000018",
+    "order_id": "MED202603300018",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-27T08:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000211",
+    "order_id": "IMG202603300012",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-26T13:57:31.350664",
+    "updated_at": "2026-03-27T10:57:31.350664",
+    "department": "妇产科",
+    "executor": "检验科"
+  },
+  {
+    "patient_id": "PAT000101",
+    "order_id": "LAB202603300002",
+    "order_type": "LAB",
+    "order_status": "检验",
+    "created_at": "2026-03-25T10:57:31.350664",
+    "updated_at": "2026-03-26T05:57:31.350664",
+    "department": "急诊科",
+    "executor": "护士站A"
+  },
+  {
+    "patient_id": "PAT000104",
+    "order_id": "LAB202603300005",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-28T14:57:31.350664",
+    "updated_at": "2026-03-28T20:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000127",
+    "order_id": "LAB202603300028",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T19:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000106",
+    "order_id": "LAB202603300007",
+    "order_type": "LAB",
+    "order_status": "送检",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-27T00:57:31.350664",
+    "department": "心内科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000125",
+    "order_id": "LAB202603300026",
+    "order_type": "LAB",
+    "order_status": "送检",
+    "created_at": "2026-03-24T15:57:31.350664",
+    "updated_at": "2026-03-25T09:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000238",
+    "order_id": "IMG202603300039",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T18:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000127",
+    "order_id": "LAB202603300028",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T18:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000011",
+    "order_id": "MED202603300011",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-27T03:57:31.350664",
+    "updated_at": "2026-03-27T10:57:31.350664",
+    "department": "儿科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000020",
+    "order_id": "MED202603300020",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-25T17:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000109",
+    "order_id": "LAB202603300010",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-27T03:57:31.350664",
+    "updated_at": "2026-03-27T11:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000136",
+    "order_id": "LAB202603300037",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T16:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000010",
+    "order_id": "MED202603300010",
+    "order_type": "MEDICATION",
+    "order_status": "护士执行",
+    "created_at": "2026-03-26T05:57:31.350664",
+    "updated_at": "2026-03-26T17:57:31.350664",
+    "department": "神经内科",
+    "executor": "护士站A"
+  },
+  {
+    "patient_id": "PAT000211",
+    "order_id": "IMG202603300012",
+    "order_type": "IMAGING",
+    "order_status": "出报告",
+    "created_at": "2026-03-26T13:57:31.350664",
+    "updated_at": "2026-03-27T16:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000114",
+    "order_id": "LAB202603300015",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-28T07:57:31.350664",
+    "updated_at": "2026-03-28T22:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000233",
+    "order_id": "IMG202603300034",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-26T04:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000137",
+    "order_id": "LAB202603300038",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-27T16:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000015",
+    "order_id": "MED202603300015",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-25T08:57:31.350664",
+    "updated_at": "2026-03-25T15:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000211",
+    "order_id": "IMG202603300012",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-26T13:57:31.350664",
+    "updated_at": "2026-03-26T19:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000223",
+    "order_id": "IMG202603300024",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-25T17:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000018",
+    "order_id": "MED202603300018",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T17:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000013",
+    "order_id": "MED202603300013",
+    "order_type": "MEDICATION",
+    "order_status": "护士执行",
+    "created_at": "2026-03-29T10:57:31.350664",
+    "updated_at": "2026-03-30T00:57:31.350664",
+    "department": "妇产科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000003",
+    "order_id": "MED202603300003",
+    "order_type": "MEDICATION",
+    "order_status": "护士执行",
+    "created_at": "2026-03-29T10:57:31.350664",
+    "updated_at": "2026-03-30T02:57:31.350664",
+    "department": "儿科",
+    "executor": "检验科"
+  },
+  {
+    "patient_id": "PAT000124",
+    "order_id": "LAB202603300025",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-24T15:57:31.350664",
+    "updated_at": "2026-03-24T16:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000112",
+    "order_id": "LAB202603300013",
+    "order_type": "LAB",
+    "order_status": "病历记录",
+    "created_at": "2026-03-25T12:57:31.350664",
+    "updated_at": "2026-03-26T07:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000204",
+    "order_id": "IMG202603300005",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-29T14:57:31.350664",
+    "updated_at": "2026-03-30T07:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000100",
+    "order_id": "LAB202603300001",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-25T05:57:31.350664",
+    "updated_at": "2026-03-25T08:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000101",
+    "order_id": "LAB202603300002",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-25T10:57:31.350664",
+    "updated_at": "2026-03-25T13:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000017",
+    "order_id": "MED202603300017",
+    "order_type": "MEDICATION",
+    "order_status": "病历记录",
+    "created_at": "2026-03-25T14:57:31.350664",
+    "updated_at": "2026-03-26T04:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000201",
+    "order_id": "IMG202603300002",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-27T08:57:31.350664",
+    "updated_at": "2026-03-27T18:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000102",
+    "order_id": "LAB202603300003",
+    "order_type": "LAB",
+    "order_status": "送检",
+    "created_at": "2026-03-28T10:57:31.350664",
+    "updated_at": "2026-03-28T21:57:31.350664",
+    "department": "急诊科",
+    "executor": "影像科"
+  },
+  {
+    "patient_id": "PAT000015",
+    "order_id": "MED202603300015",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-25T08:57:31.350664",
+    "updated_at": "2026-03-25T11:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000110",
+    "order_id": "LAB202603300011",
+    "order_type": "LAB",
+    "order_status": "审核报告",
+    "created_at": "2026-03-27T05:57:31.350664",
+    "updated_at": "2026-03-27T23:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000131",
+    "order_id": "LAB202603300032",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T19:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000017",
+    "order_id": "MED202603300017",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-25T14:57:31.350664",
+    "updated_at": "2026-03-25T20:57:31.350664",
+    "department": "消化内科",
+    "executor": "护士站A"
+  },
+  {
+    "patient_id": "PAT000109",
+    "order_id": "LAB202603300010",
+    "order_type": "LAB",
+    "order_status": "送检",
+    "created_at": "2026-03-27T03:57:31.350664",
+    "updated_at": "2026-03-27T10:57:31.350664",
+    "department": "心内科",
+    "executor": "影像科"
+  },
+  {
+    "patient_id": "PAT000013",
+    "order_id": "MED202603300013",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-29T10:57:31.350664",
+    "updated_at": "2026-03-29T16:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000001",
+    "order_id": "MED202603300001",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-29T14:57:31.350664",
+    "updated_at": "2026-03-30T00:57:31.350664",
+    "department": "消化内科",
+    "executor": "影像科"
+  },
+  {
+    "patient_id": "PAT000102",
+    "order_id": "LAB202603300003",
+    "order_type": "LAB",
+    "order_status": "病历记录",
+    "created_at": "2026-03-28T10:57:31.350664",
+    "updated_at": "2026-03-29T07:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000023",
+    "order_id": "MED202603300023",
+    "order_type": "MEDICATION",
+    "order_status": "护士执行",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-30T00:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000202",
+    "order_id": "IMG202603300003",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-25T14:57:31.350664",
+    "updated_at": "2026-03-25T18:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000004",
+    "order_id": "MED202603300004",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-27T07:57:31.350664",
+    "updated_at": "2026-03-27T09:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000233",
+    "order_id": "IMG202603300034",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-25T18:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000005",
+    "order_id": "MED202603300005",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-30T04:57:31.350664",
+    "department": "心内科",
+    "executor": "影像科"
+  },
+  {
+    "patient_id": "PAT000205",
+    "order_id": "IMG202603300006",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-28T04:57:31.350664",
+    "updated_at": "2026-03-28T19:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000235",
+    "order_id": "IMG202603300036",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-27T22:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000020",
+    "order_id": "MED202603300020",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-26T04:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000102",
+    "order_id": "LAB202603300003",
+    "order_type": "LAB",
+    "order_status": "检验",
+    "created_at": "2026-03-28T10:57:31.350664",
+    "updated_at": "2026-03-29T02:57:31.350664",
+    "department": "急诊科",
+    "executor": "影像科"
+  },
+  {
+    "patient_id": "PAT000111",
+    "order_id": "LAB202603300012",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-28T09:57:31.350664",
+    "updated_at": "2026-03-28T20:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000022",
+    "order_id": "MED202603300022",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T17:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000110",
+    "order_id": "LAB202603300011",
+    "order_type": "LAB",
+    "order_status": "病历记录",
+    "created_at": "2026-03-27T05:57:31.350664",
+    "updated_at": "2026-03-28T00:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000020",
+    "order_id": "MED202603300020",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-26T03:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000204",
+    "order_id": "IMG202603300005",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-29T14:57:31.350664",
+    "updated_at": "2026-03-29T22:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000107",
+    "order_id": "LAB202603300008",
+    "order_type": "LAB",
+    "order_status": "检验",
+    "created_at": "2026-03-27T10:57:31.350664",
+    "updated_at": "2026-03-28T02:57:31.350664",
+    "department": "妇产科",
+    "executor": "检验科"
+  },
+  {
+    "patient_id": "PAT000203",
+    "order_id": "IMG202603300004",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-28T10:57:31.350664",
+    "updated_at": "2026-03-28T23:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000103",
+    "order_id": "LAB202603300004",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-26T05:57:31.350664",
+    "updated_at": "2026-03-26T12:57:31.350664",
+    "department": "消化内科",
+    "executor": "影像科"
+  },
+  {
+    "patient_id": "PAT000223",
+    "order_id": "IMG202603300024",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-25T20:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000236",
+    "order_id": "IMG202603300037",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-30T05:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000115",
+    "order_id": "LAB202603300016",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-26T13:57:31.350664",
+    "updated_at": "2026-03-26T17:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000016",
+    "order_id": "MED202603300016",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-25T03:57:31.350664",
+    "updated_at": "2026-03-25T12:57:31.350664",
+    "department": "心内科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000222",
+    "order_id": "IMG202603300023",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-20T15:57:31.350664",
+    "updated_at": "2026-03-20T17:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000222",
+    "order_id": "IMG202603300023",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-20T15:57:31.350664",
+    "updated_at": "2026-03-23T00:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000004",
+    "order_id": "MED202603300004",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-27T07:57:31.350664",
+    "updated_at": "2026-03-27T10:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000016",
+    "order_id": "MED202603300016",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-25T03:57:31.350664",
+    "updated_at": "2026-03-25T06:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000123",
+    "order_id": "LAB202603300024",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-23T15:57:31.350664",
+    "updated_at": "2026-03-24T10:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000002",
+    "order_id": "MED202603300002",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-25T13:57:31.350664",
+    "updated_at": "2026-03-25T19:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000124",
+    "order_id": "LAB202603300025",
+    "order_type": "LAB",
+    "order_status": "送检",
+    "created_at": "2026-03-24T15:57:31.350664",
+    "updated_at": "2026-03-25T07:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000126",
+    "order_id": "LAB202603300027",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T16:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000108",
+    "order_id": "LAB202603300009",
+    "order_type": "LAB",
+    "order_status": "审核报告",
+    "created_at": "2026-03-27T03:57:31.350664",
+    "updated_at": "2026-03-27T23:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000109",
+    "order_id": "LAB202603300010",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-27T03:57:31.350664",
+    "updated_at": "2026-03-27T07:57:31.350664",
+    "department": "心内科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000205",
+    "order_id": "IMG202603300006",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-28T04:57:31.350664",
+    "updated_at": "2026-03-28T15:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000125",
+    "order_id": "LAB202603300026",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-24T15:57:31.350664",
+    "updated_at": "2026-03-25T06:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000114",
+    "order_id": "LAB202603300015",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-28T07:57:31.350664",
+    "updated_at": "2026-03-28T13:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000107",
+    "order_id": "LAB202603300008",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-27T10:57:31.350664",
+    "updated_at": "2026-03-27T20:57:31.350664",
+    "department": "妇产科",
+    "executor": "手术室"
+  },
+  {
+    "patient_id": "PAT000237",
+    "order_id": "IMG202603300038",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T18:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000008",
+    "order_id": "MED202603300008",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T18:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000210",
+    "order_id": "IMG202603300011",
+    "order_type": "IMAGING",
+    "order_status": "病历记录",
+    "created_at": "2026-03-26T12:57:31.350664",
+    "updated_at": "2026-03-27T15:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000208",
+    "order_id": "IMG202603300009",
+    "order_type": "IMAGING",
+    "order_status": "病历记录",
+    "created_at": "2026-03-29T04:57:31.350664",
+    "updated_at": "2026-03-30T08:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000207",
+    "order_id": "IMG202603300008",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-27T09:57:31.350664",
+    "updated_at": "2026-03-27T15:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000026",
+    "order_id": "MED202603300026",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T18:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000116",
+    "order_id": "LAB202603300017",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-29T09:57:31.350664",
+    "updated_at": "2026-03-29T11:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000100",
+    "order_id": "LAB202603300001",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-25T05:57:31.350664",
+    "updated_at": "2026-03-25T17:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000202",
+    "order_id": "IMG202603300003",
+    "order_type": "IMAGING",
+    "order_status": "出报告",
+    "created_at": "2026-03-25T14:57:31.350664",
+    "updated_at": "2026-03-26T17:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000104",
+    "order_id": "LAB202603300005",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-28T14:57:31.350664",
+    "updated_at": "2026-03-29T00:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000019",
+    "order_id": "MED202603300019",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-26T03:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000014",
+    "order_id": "MED202603300014",
+    "order_type": "MEDICATION",
+    "order_status": "病历记录",
+    "created_at": "2026-03-28T06:57:31.350664",
+    "updated_at": "2026-03-28T20:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000006",
+    "order_id": "MED202603300006",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-26T09:57:31.350664",
+    "updated_at": "2026-03-26T16:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000209",
+    "order_id": "IMG202603300010",
+    "order_type": "IMAGING",
+    "order_status": "出报告",
+    "created_at": "2026-03-28T14:57:31.350664",
+    "updated_at": "2026-03-29T22:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000110",
+    "order_id": "LAB202603300011",
+    "order_type": "LAB",
+    "order_status": "检验",
+    "created_at": "2026-03-27T05:57:31.350664",
+    "updated_at": "2026-03-27T22:57:31.350664",
+    "department": "妇产科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000005",
+    "order_id": "MED202603300005",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-30T01:57:31.350664",
+    "department": "心内科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000005",
+    "order_id": "MED202603300005",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T18:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000234",
+    "order_id": "IMG202603300035",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T22:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000113",
+    "order_id": "LAB202603300014",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-27T07:57:31.350664",
+    "updated_at": "2026-03-27T12:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000212",
+    "order_id": "IMG202603300013",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-29T12:57:31.350664",
+    "updated_at": "2026-03-30T12:57:31.350664",
+    "department": "呼吸内科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000011",
+    "order_id": "MED202603300011",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-27T03:57:31.350664",
+    "updated_at": "2026-03-27T09:57:31.350664",
+    "department": "儿科",
+    "executor": "检验科"
+  },
+  {
+    "patient_id": "PAT000015",
+    "order_id": "MED202603300015",
+    "order_type": "MEDICATION",
+    "order_status": "病历记录",
+    "created_at": "2026-03-25T08:57:31.350664",
+    "updated_at": "2026-03-25T23:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000006",
+    "order_id": "MED202603300006",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-26T09:57:31.350664",
+    "updated_at": "2026-03-26T12:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000110",
+    "order_id": "LAB202603300011",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-27T05:57:31.350664",
+    "updated_at": "2026-03-27T10:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000136",
+    "order_id": "LAB202603300037",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T18:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000111",
+    "order_id": "LAB202603300012",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-28T09:57:31.350664",
+    "updated_at": "2026-03-28T15:57:31.350664",
+    "department": "心内科",
+    "executor": "影像科"
+  },
+  {
+    "patient_id": "PAT000201",
+    "order_id": "IMG202603300002",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-27T08:57:31.350664",
+    "updated_at": "2026-03-28T04:57:31.350664",
+    "department": "心内科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000032",
+    "order_id": "MED202603300032",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T22:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000238",
+    "order_id": "IMG202603300039",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T22:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000228",
+    "order_id": "IMG202603300029",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-25T21:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000010",
+    "order_id": "MED202603300010",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-26T05:57:31.350664",
+    "updated_at": "2026-03-26T13:57:31.350664",
+    "department": "神经内科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000204",
+    "order_id": "IMG202603300005",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-29T14:57:31.350664",
+    "updated_at": "2026-03-30T13:57:31.350664",
+    "department": "急诊科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000100",
+    "order_id": "LAB202603300001",
+    "order_type": "LAB",
+    "order_status": "病历记录",
+    "created_at": "2026-03-25T05:57:31.350664",
+    "updated_at": "2026-03-26T00:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000105",
+    "order_id": "LAB202603300006",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-26T14:57:31.350664",
+    "updated_at": "2026-03-26T18:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000123",
+    "order_id": "LAB202603300024",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-23T15:57:31.350664",
+    "updated_at": "2026-03-23T18:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000011",
+    "order_id": "MED202603300011",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-27T03:57:31.350664",
+    "updated_at": "2026-03-27T04:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000208",
+    "order_id": "IMG202603300009",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-29T04:57:31.350664",
+    "updated_at": "2026-03-29T09:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000018",
+    "order_id": "MED202603300018",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-27T05:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000105",
+    "order_id": "LAB202603300006",
+    "order_type": "LAB",
+    "order_status": "审核报告",
+    "created_at": "2026-03-26T14:57:31.350664",
+    "updated_at": "2026-03-27T09:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000008",
+    "order_id": "MED202603300008",
+    "order_type": "MEDICATION",
+    "order_status": "护士执行",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-30T03:57:31.350664",
+    "department": "消化内科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000215",
+    "order_id": "IMG202603300016",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-27T13:57:31.350664",
+    "updated_at": "2026-03-27T22:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000008",
+    "order_id": "MED202603300008",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T23:57:31.350664",
+    "department": "消化内科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000216",
+    "order_id": "IMG202603300017",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-29T12:57:31.350664",
+    "updated_at": "2026-03-30T11:57:31.350664",
+    "department": "消化内科",
+    "executor": "检验科"
+  },
+  {
+    "patient_id": "PAT000021",
+    "order_id": "MED202603300021",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-27T17:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000030",
+    "order_id": "MED202603300030",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T21:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000112",
+    "order_id": "LAB202603300013",
+    "order_type": "LAB",
+    "order_status": "送检",
+    "created_at": "2026-03-25T12:57:31.350664",
+    "updated_at": "2026-03-25T23:57:31.350664",
+    "department": "儿科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000110",
+    "order_id": "LAB202603300011",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-27T05:57:31.350664",
+    "updated_at": "2026-03-27T13:57:31.350664",
+    "department": "妇产科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000019",
+    "order_id": "MED202603300019",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-26T05:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000032",
+    "order_id": "MED202603300032",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T21:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000031",
+    "order_id": "MED202603300031",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T18:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000004",
+    "order_id": "MED202603300004",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-27T07:57:31.350664",
+    "updated_at": "2026-03-27T17:57:31.350664",
+    "department": "神经内科",
+    "executor": "影像科"
+  },
+  {
+    "patient_id": "PAT000235",
+    "order_id": "IMG202603300036",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-27T18:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000107",
+    "order_id": "LAB202603300008",
+    "order_type": "LAB",
+    "order_status": "审核报告",
+    "created_at": "2026-03-27T10:57:31.350664",
+    "updated_at": "2026-03-28T03:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000202",
+    "order_id": "IMG202603300003",
+    "order_type": "IMAGING",
+    "order_status": "病历记录",
+    "created_at": "2026-03-25T14:57:31.350664",
+    "updated_at": "2026-03-27T00:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000233",
+    "order_id": "IMG202603300034",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-26T05:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000227",
+    "order_id": "IMG202603300028",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T18:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000034",
+    "order_id": "MED202603300034",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T18:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000229",
+    "order_id": "IMG202603300030",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-25T16:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000101",
+    "order_id": "LAB202603300002",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-25T10:57:31.350664",
+    "updated_at": "2026-03-25T19:57:31.350664",
+    "department": "急诊科",
+    "executor": "影像科"
+  },
+  {
+    "patient_id": "PAT000215",
+    "order_id": "IMG202603300016",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-27T13:57:31.350664",
+    "updated_at": "2026-03-28T13:57:31.350664",
+    "department": "骨科",
+    "executor": "护士站A"
+  },
+  {
+    "patient_id": "PAT000017",
+    "order_id": "MED202603300017",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-25T14:57:31.350664",
+    "updated_at": "2026-03-25T22:57:31.350664",
+    "department": "消化内科",
+    "executor": "护士站A"
+  },
+  {
+    "patient_id": "PAT000201",
+    "order_id": "IMG202603300002",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-27T08:57:31.350664",
+    "updated_at": "2026-03-28T02:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000012",
+    "order_id": "MED202603300012",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-27T14:57:31.350664",
+    "updated_at": "2026-03-27T17:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000110",
+    "order_id": "LAB202603300011",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-27T05:57:31.350664",
+    "updated_at": "2026-03-27T20:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000110",
+    "order_id": "LAB202603300011",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-27T05:57:31.350664",
+    "updated_at": "2026-03-27T09:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000204",
+    "order_id": "IMG202603300005",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-29T14:57:31.350664",
+    "updated_at": "2026-03-30T03:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000205",
+    "order_id": "IMG202603300006",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-28T04:57:31.350664",
+    "updated_at": "2026-03-28T23:57:31.350664",
+    "department": "呼吸内科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000007",
+    "order_id": "MED202603300007",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-28T02:57:31.350664",
+    "department": "心内科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000235",
+    "order_id": "IMG202603300036",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-28T05:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000005",
+    "order_id": "MED202603300005",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T21:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000007",
+    "order_id": "MED202603300007",
+    "order_type": "MEDICATION",
+    "order_status": "病历记录",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-28T06:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000005",
+    "order_id": "MED202603300005",
+    "order_type": "MEDICATION",
+    "order_status": "护士执行",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-30T08:57:31.350664",
+    "department": "心内科",
+    "executor": "手术室"
+  },
+  {
+    "patient_id": "PAT000030",
+    "order_id": "MED202603300030",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T16:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000012",
+    "order_id": "MED202603300012",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-27T14:57:31.350664",
+    "updated_at": "2026-03-28T00:57:31.350664",
+    "department": "急诊科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000235",
+    "order_id": "IMG202603300036",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-28T04:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000101",
+    "order_id": "LAB202603300002",
+    "order_type": "LAB",
+    "order_status": "病历记录",
+    "created_at": "2026-03-25T10:57:31.350664",
+    "updated_at": "2026-03-26T10:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000002",
+    "order_id": "MED202603300002",
+    "order_type": "MEDICATION",
+    "order_status": "病历记录",
+    "created_at": "2026-03-25T13:57:31.350664",
+    "updated_at": "2026-03-26T07:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000210",
+    "order_id": "IMG202603300011",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-26T12:57:31.350664",
+    "updated_at": "2026-03-26T17:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000024",
+    "order_id": "MED202603300024",
+    "order_type": "MEDICATION",
+    "order_status": "护士执行",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-27T23:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000011",
+    "order_id": "MED202603300011",
+    "order_type": "MEDICATION",
+    "order_status": "病历记录",
+    "created_at": "2026-03-27T03:57:31.350664",
+    "updated_at": "2026-03-27T15:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000203",
+    "order_id": "IMG202603300004",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-28T10:57:31.350664",
+    "updated_at": "2026-03-29T04:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000114",
+    "order_id": "LAB202603300015",
+    "order_type": "LAB",
+    "order_status": "检验",
+    "created_at": "2026-03-28T07:57:31.350664",
+    "updated_at": "2026-03-29T01:57:31.350664",
+    "department": "骨科",
+    "executor": "手术室"
+  },
+  {
+    "patient_id": "PAT000033",
+    "order_id": "MED202603300033",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T18:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000108",
+    "order_id": "LAB202603300009",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-27T03:57:31.350664",
+    "updated_at": "2026-03-27T09:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000238",
+    "order_id": "IMG202603300039",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-30T04:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000112",
+    "order_id": "LAB202603300013",
+    "order_type": "LAB",
+    "order_status": "审核报告",
+    "created_at": "2026-03-25T12:57:31.350664",
+    "updated_at": "2026-03-26T06:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000106",
+    "order_id": "LAB202603300007",
+    "order_type": "LAB",
+    "order_status": "检验",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-27T02:57:31.350664",
+    "department": "心内科",
+    "executor": "检验科"
+  },
+  {
+    "patient_id": "PAT000003",
+    "order_id": "MED202603300003",
+    "order_type": "MEDICATION",
+    "order_status": "病历记录",
+    "created_at": "2026-03-29T10:57:31.350664",
+    "updated_at": "2026-03-30T06:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000133",
+    "order_id": "LAB202603300034",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T19:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000116",
+    "order_id": "LAB202603300017",
+    "order_type": "LAB",
+    "order_status": "病历记录",
+    "created_at": "2026-03-29T09:57:31.350664",
+    "updated_at": "2026-03-29T21:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000215",
+    "order_id": "IMG202603300016",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-27T13:57:31.350664",
+    "updated_at": "2026-03-27T18:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000215",
+    "order_id": "IMG202603300016",
+    "order_type": "IMAGING",
+    "order_status": "出报告",
+    "created_at": "2026-03-27T13:57:31.350664",
+    "updated_at": "2026-03-28T16:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000133",
+    "order_id": "LAB202603300034",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T18:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000105",
+    "order_id": "LAB202603300006",
+    "order_type": "LAB",
+    "order_status": "送检",
+    "created_at": "2026-03-26T14:57:31.350664",
+    "updated_at": "2026-03-27T02:57:31.350664",
+    "department": "呼吸内科",
+    "executor": "检验科"
+  },
+  {
+    "patient_id": "PAT000135",
+    "order_id": "LAB202603300036",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T16:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000222",
+    "order_id": "IMG202603300023",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-20T15:57:31.350664",
+    "updated_at": "2026-03-20T20:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000032",
+    "order_id": "MED202603300032",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T16:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000106",
+    "order_id": "LAB202603300007",
+    "order_type": "LAB",
+    "order_status": "病历记录",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-27T04:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000105",
+    "order_id": "LAB202603300006",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-26T14:57:31.350664",
+    "updated_at": "2026-03-27T00:57:31.350664",
+    "department": "呼吸内科",
+    "executor": "手术室"
+  },
+  {
+    "patient_id": "PAT000129",
+    "order_id": "LAB202603300030",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-25T16:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000024",
+    "order_id": "MED202603300024",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-27T18:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000002",
+    "order_id": "MED202603300002",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-25T13:57:31.350664",
+    "updated_at": "2026-03-25T17:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000216",
+    "order_id": "IMG202603300017",
+    "order_type": "IMAGING",
+    "order_status": "出报告",
+    "created_at": "2026-03-29T12:57:31.350664",
+    "updated_at": "2026-03-30T14:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000017",
+    "order_id": "MED202603300017",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-25T14:57:31.350664",
+    "updated_at": "2026-03-25T15:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000203",
+    "order_id": "IMG202603300004",
+    "order_type": "IMAGING",
+    "order_status": "病历记录",
+    "created_at": "2026-03-28T10:57:31.350664",
+    "updated_at": "2026-03-30T00:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000114",
+    "order_id": "LAB202603300015",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-28T07:57:31.350664",
+    "updated_at": "2026-03-28T11:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000109",
+    "order_id": "LAB202603300010",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-27T03:57:31.350664",
+    "updated_at": "2026-03-27T06:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000008",
+    "order_id": "MED202603300008",
+    "order_type": "MEDICATION",
+    "order_status": "病历记录",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-30T04:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000136",
+    "order_id": "LAB202603300037",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T19:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000005",
+    "order_id": "MED202603300005",
+    "order_type": "MEDICATION",
+    "order_status": "病历记录",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-30T11:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000226",
+    "order_id": "IMG202603300027",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-22T15:57:31.350664",
+    "updated_at": "2026-03-22T20:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000110",
+    "order_id": "LAB202603300011",
+    "order_type": "LAB",
+    "order_status": "送检",
+    "created_at": "2026-03-27T05:57:31.350664",
+    "updated_at": "2026-03-27T16:57:31.350664",
+    "department": "妇产科",
+    "executor": "护士站A"
+  },
+  {
+    "patient_id": "PAT000122",
+    "order_id": "LAB202603300023",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-23T15:57:31.350664",
+    "updated_at": "2026-03-24T06:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000114",
+    "order_id": "LAB202603300015",
+    "order_type": "LAB",
+    "order_status": "病历记录",
+    "created_at": "2026-03-28T07:57:31.350664",
+    "updated_at": "2026-03-29T03:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000134",
+    "order_id": "LAB202603300035",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T18:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000208",
+    "order_id": "IMG202603300009",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-29T04:57:31.350664",
+    "updated_at": "2026-03-29T19:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000101",
+    "order_id": "LAB202603300002",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-25T10:57:31.350664",
+    "updated_at": "2026-03-26T03:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000235",
+    "order_id": "IMG202603300036",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-27T16:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000006",
+    "order_id": "MED202603300006",
+    "order_type": "MEDICATION",
+    "order_status": "护士执行",
+    "created_at": "2026-03-26T09:57:31.350664",
+    "updated_at": "2026-03-27T03:57:31.350664",
+    "department": "骨科",
+    "executor": "检验科"
+  },
+  {
+    "patient_id": "PAT000125",
+    "order_id": "LAB202603300026",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-24T15:57:31.350664",
+    "updated_at": "2026-03-24T18:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000010",
+    "order_id": "MED202603300010",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-26T05:57:31.350664",
+    "updated_at": "2026-03-26T06:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000238",
+    "order_id": "IMG202603300039",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-30T05:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000009",
+    "order_id": "MED202603300009",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-25T18:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000009",
+    "order_id": "MED202603300009",
+    "order_type": "MEDICATION",
+    "order_status": "病历记录",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-26T07:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000206",
+    "order_id": "IMG202603300007",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-25T09:57:31.350664",
+    "updated_at": "2026-03-26T04:57:31.350664",
+    "department": "儿科",
+    "executor": "检验科"
+  },
+  {
+    "patient_id": "PAT000234",
+    "order_id": "IMG202603300035",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T18:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000134",
+    "order_id": "LAB202603300035",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T16:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000017",
+    "order_id": "MED202603300017",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-25T14:57:31.350664",
+    "updated_at": "2026-03-25T18:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000216",
+    "order_id": "IMG202603300017",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-29T12:57:31.350664",
+    "updated_at": "2026-03-30T08:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000208",
+    "order_id": "IMG202603300009",
+    "order_type": "IMAGING",
+    "order_status": "出报告",
+    "created_at": "2026-03-29T04:57:31.350664",
+    "updated_at": "2026-03-30T05:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000013",
+    "order_id": "MED202603300013",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-29T10:57:31.350664",
+    "updated_at": "2026-03-29T18:57:31.350664",
+    "department": "妇产科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000103",
+    "order_id": "LAB202603300004",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-26T05:57:31.350664",
+    "updated_at": "2026-03-26T17:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000205",
+    "order_id": "IMG202603300006",
+    "order_type": "IMAGING",
+    "order_status": "出报告",
+    "created_at": "2026-03-28T04:57:31.350664",
+    "updated_at": "2026-03-29T03:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000020",
+    "order_id": "MED202603300020",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-26T05:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000002",
+    "order_id": "MED202603300002",
+    "order_type": "MEDICATION",
+    "order_status": "护士执行",
+    "created_at": "2026-03-25T13:57:31.350664",
+    "updated_at": "2026-03-26T03:57:31.350664",
+    "department": "神经内科",
+    "executor": "手术室"
+  },
+  {
+    "patient_id": "PAT000234",
+    "order_id": "IMG202603300035",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T16:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000237",
+    "order_id": "IMG202603300038",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-27T05:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000102",
+    "order_id": "LAB202603300003",
+    "order_type": "LAB",
+    "order_status": "审核报告",
+    "created_at": "2026-03-28T10:57:31.350664",
+    "updated_at": "2026-03-29T03:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000009",
+    "order_id": "MED202603300009",
+    "order_type": "MEDICATION",
+    "order_status": "护士执行",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-26T04:57:31.350664",
+    "department": "神经内科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000116",
+    "order_id": "LAB202603300017",
+    "order_type": "LAB",
+    "order_status": "送检",
+    "created_at": "2026-03-29T09:57:31.350664",
+    "updated_at": "2026-03-29T16:57:31.350664",
+    "department": "神经内科",
+    "executor": "手术室"
+  },
+  {
+    "patient_id": "PAT000103",
+    "order_id": "LAB202603300004",
+    "order_type": "LAB",
+    "order_status": "检验",
+    "created_at": "2026-03-26T05:57:31.350664",
+    "updated_at": "2026-03-26T20:57:31.350664",
+    "department": "消化内科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000028",
+    "order_id": "MED202603300028",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-27T18:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000021",
+    "order_id": "MED202603300021",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-28T08:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000214",
+    "order_id": "IMG202603300015",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-29T02:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000200",
+    "order_id": "IMG202603300001",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-25T05:57:31.350664",
+    "updated_at": "2026-03-25T12:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000207",
+    "order_id": "IMG202603300008",
+    "order_type": "IMAGING",
+    "order_status": "出报告",
+    "created_at": "2026-03-27T09:57:31.350664",
+    "updated_at": "2026-03-28T03:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000127",
+    "order_id": "LAB202603300028",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T16:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000131",
+    "order_id": "LAB202603300032",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T16:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000016",
+    "order_id": "MED202603300016",
+    "order_type": "MEDICATION",
+    "order_status": "护士执行",
+    "created_at": "2026-03-25T03:57:31.350664",
+    "updated_at": "2026-03-25T14:57:31.350664",
+    "department": "心内科",
+    "executor": "护士站A"
+  },
+  {
+    "patient_id": "PAT000112",
+    "order_id": "LAB202603300013",
+    "order_type": "LAB",
+    "order_status": "检验",
+    "created_at": "2026-03-25T12:57:31.350664",
+    "updated_at": "2026-03-26T04:57:31.350664",
+    "department": "儿科",
+    "executor": "检验科"
+  },
+  {
+    "patient_id": "PAT000026",
+    "order_id": "MED202603300026",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T16:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000027",
+    "order_id": "MED202603300027",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T18:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000108",
+    "order_id": "LAB202603300009",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-27T03:57:31.350664",
+    "updated_at": "2026-03-27T19:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000107",
+    "order_id": "LAB202603300008",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-27T10:57:31.350664",
+    "updated_at": "2026-03-27T13:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000204",
+    "order_id": "IMG202603300005",
+    "order_type": "IMAGING",
+    "order_status": "病历记录",
+    "created_at": "2026-03-29T14:57:31.350664",
+    "updated_at": "2026-03-30T22:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000234",
+    "order_id": "IMG202603300035",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-29T05:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000004",
+    "order_id": "MED202603300004",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-27T07:57:31.350664",
+    "updated_at": "2026-03-27T13:57:31.350664",
+    "department": "神经内科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000135",
+    "order_id": "LAB202603300036",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T18:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000016",
+    "order_id": "MED202603300016",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-25T03:57:31.350664",
+    "updated_at": "2026-03-25T10:57:31.350664",
+    "department": "心内科",
+    "executor": "手术室"
+  },
+  {
+    "patient_id": "PAT000209",
+    "order_id": "IMG202603300010",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-28T14:57:31.350664",
+    "updated_at": "2026-03-28T22:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000207",
+    "order_id": "IMG202603300008",
+    "order_type": "IMAGING",
+    "order_status": "病历记录",
+    "created_at": "2026-03-27T09:57:31.350664",
+    "updated_at": "2026-03-28T11:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000023",
+    "order_id": "MED202603300023",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T18:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000215",
+    "order_id": "IMG202603300016",
+    "order_type": "IMAGING",
+    "order_status": "病历记录",
+    "created_at": "2026-03-27T13:57:31.350664",
+    "updated_at": "2026-03-28T18:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000137",
+    "order_id": "LAB202603300038",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-27T19:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000018",
+    "order_id": "MED202603300018",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-27T03:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000138",
+    "order_id": "LAB202603300039",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T16:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000028",
+    "order_id": "MED202603300028",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-27T21:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000129",
+    "order_id": "LAB202603300030",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-25T19:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000133",
+    "order_id": "LAB202603300034",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T16:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000008",
+    "order_id": "MED202603300008",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T19:57:31.350664",
+    "department": "消化内科",
+    "executor": "手术室"
+  },
+  {
+    "patient_id": "PAT000228",
+    "order_id": "IMG202603300029",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-25T18:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000113",
+    "order_id": "LAB202603300014",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-27T07:57:31.350664",
+    "updated_at": "2026-03-27T14:57:31.350664",
+    "department": "心内科",
+    "executor": "影像科"
+  },
+  {
+    "patient_id": "PAT000111",
+    "order_id": "LAB202603300012",
+    "order_type": "LAB",
+    "order_status": "检验",
+    "created_at": "2026-03-28T09:57:31.350664",
+    "updated_at": "2026-03-29T00:57:31.350664",
+    "department": "心内科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000212",
+    "order_id": "IMG202603300013",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-29T12:57:31.350664",
+    "updated_at": "2026-03-30T05:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000122",
+    "order_id": "LAB202603300023",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-23T15:57:31.350664",
+    "updated_at": "2026-03-23T16:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000023",
+    "order_id": "MED202603300023",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T16:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000103",
+    "order_id": "LAB202603300004",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-26T05:57:31.350664",
+    "updated_at": "2026-03-26T10:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000100",
+    "order_id": "LAB202603300001",
+    "order_type": "LAB",
+    "order_status": "检验",
+    "created_at": "2026-03-25T05:57:31.350664",
+    "updated_at": "2026-03-25T21:57:31.350664",
+    "department": "神经内科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000115",
+    "order_id": "LAB202603300016",
+    "order_type": "LAB",
+    "order_status": "检验",
+    "created_at": "2026-03-26T13:57:31.350664",
+    "updated_at": "2026-03-27T01:57:31.350664",
+    "department": "骨科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000014",
+    "order_id": "MED202603300014",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-28T06:57:31.350664",
+    "updated_at": "2026-03-28T08:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000115",
+    "order_id": "LAB202603300016",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-26T13:57:31.350664",
+    "updated_at": "2026-03-26T16:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000224",
+    "order_id": "IMG202603300025",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-20T15:57:31.350664",
+    "updated_at": "2026-03-21T00:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000137",
+    "order_id": "LAB202603300038",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-27T18:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000210",
+    "order_id": "IMG202603300011",
+    "order_type": "IMAGING",
+    "order_status": "出报告",
+    "created_at": "2026-03-26T12:57:31.350664",
+    "updated_at": "2026-03-27T07:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000109",
+    "order_id": "LAB202603300010",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-27T03:57:31.350664",
+    "updated_at": "2026-03-27T04:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000024",
+    "order_id": "MED202603300024",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-27T16:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000106",
+    "order_id": "LAB202603300007",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T17:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000238",
+    "order_id": "IMG202603300039",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T16:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000009",
+    "order_id": "MED202603300009",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-25T22:57:31.350664",
+    "department": "神经内科",
+    "executor": "护士站A"
+  },
+  {
+    "patient_id": "PAT000015",
+    "order_id": "MED202603300015",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-25T08:57:31.350664",
+    "updated_at": "2026-03-25T17:57:31.350664",
+    "department": "神经内科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000214",
+    "order_id": "IMG202603300015",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-29T07:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000236",
+    "order_id": "IMG202603300037",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-30T04:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000101",
+    "order_id": "LAB202603300002",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-25T10:57:31.350664",
+    "updated_at": "2026-03-25T15:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000213",
+    "order_id": "IMG202603300014",
+    "order_type": "IMAGING",
+    "order_status": "出报告",
+    "created_at": "2026-03-27T13:57:31.350664",
+    "updated_at": "2026-03-28T19:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000123",
+    "order_id": "LAB202603300024",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-23T15:57:31.350664",
+    "updated_at": "2026-03-24T06:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000029",
+    "order_id": "MED202603300029",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T21:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000027",
+    "order_id": "MED202603300027",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T20:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000006",
+    "order_id": "MED202603300006",
+    "order_type": "MEDICATION",
+    "order_status": "病历记录",
+    "created_at": "2026-03-26T09:57:31.350664",
+    "updated_at": "2026-03-27T04:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000108",
+    "order_id": "LAB202603300009",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-27T03:57:31.350664",
+    "updated_at": "2026-03-27T13:57:31.350664",
+    "department": "呼吸内科",
+    "executor": "检验科"
+  },
+  {
+    "patient_id": "PAT000031",
+    "order_id": "MED202603300031",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T22:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000019",
+    "order_id": "MED202603300019",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-26T08:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000109",
+    "order_id": "LAB202603300010",
+    "order_type": "LAB",
+    "order_status": "审核报告",
+    "created_at": "2026-03-27T03:57:31.350664",
+    "updated_at": "2026-03-27T16:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000001",
+    "order_id": "MED202603300001",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-29T14:57:31.350664",
+    "updated_at": "2026-03-29T16:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000228",
+    "order_id": "IMG202603300029",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-25T16:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000003",
+    "order_id": "MED202603300003",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-29T10:57:31.350664",
+    "updated_at": "2026-03-29T13:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000102",
+    "order_id": "LAB202603300003",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-28T10:57:31.350664",
+    "updated_at": "2026-03-28T16:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000201",
+    "order_id": "IMG202603300002",
+    "order_type": "IMAGING",
+    "order_status": "出报告",
+    "created_at": "2026-03-27T08:57:31.350664",
+    "updated_at": "2026-03-28T06:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000106",
+    "order_id": "LAB202603300007",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T22:57:31.350664",
+    "department": "心内科",
+    "executor": "手术室"
+  },
+  {
+    "patient_id": "PAT000007",
+    "order_id": "MED202603300007",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-27T18:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000021",
+    "order_id": "MED202603300021",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-28T03:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000030",
+    "order_id": "MED202603300030",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T22:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000116",
+    "order_id": "LAB202603300017",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-29T09:57:31.350664",
+    "updated_at": "2026-03-29T18:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000034",
+    "order_id": "MED202603300034",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T21:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000236",
+    "order_id": "IMG202603300037",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T18:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000015",
+    "order_id": "MED202603300015",
+    "order_type": "MEDICATION",
+    "order_status": "护士执行",
+    "created_at": "2026-03-25T08:57:31.350664",
+    "updated_at": "2026-03-25T22:57:31.350664",
+    "department": "神经内科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000209",
+    "order_id": "IMG202603300010",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-28T14:57:31.350664",
+    "updated_at": "2026-03-29T06:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000122",
+    "order_id": "LAB202603300023",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-23T15:57:31.350664",
+    "updated_at": "2026-03-24T09:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000124",
+    "order_id": "LAB202603300025",
+    "order_type": "LAB",
+    "order_status": "检验",
+    "created_at": "2026-03-24T15:57:31.350664",
+    "updated_at": "2026-03-25T10:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000029",
+    "order_id": "MED202603300029",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T22:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000030",
+    "order_id": "MED202603300030",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T18:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000125",
+    "order_id": "LAB202603300026",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-24T15:57:31.350664",
+    "updated_at": "2026-03-25T10:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000122",
+    "order_id": "LAB202603300023",
+    "order_type": "LAB",
+    "order_status": "检验",
+    "created_at": "2026-03-23T15:57:31.350664",
+    "updated_at": "2026-03-24T11:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000008",
+    "order_id": "MED202603300008",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T16:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000010",
+    "order_id": "MED202603300010",
+    "order_type": "MEDICATION",
+    "order_status": "病历记录",
+    "created_at": "2026-03-26T05:57:31.350664",
+    "updated_at": "2026-03-26T20:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000129",
+    "order_id": "LAB202603300030",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-25T18:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000006",
+    "order_id": "MED202603300006",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-26T09:57:31.350664",
+    "updated_at": "2026-03-26T23:57:31.350664",
+    "department": "骨科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000128",
+    "order_id": "LAB202603300029",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T18:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000223",
+    "order_id": "IMG202603300024",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-26T00:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000104",
+    "order_id": "LAB202603300005",
+    "order_type": "LAB",
+    "order_status": "检验",
+    "created_at": "2026-03-28T14:57:31.350664",
+    "updated_at": "2026-03-29T01:57:31.350664",
+    "department": "神经内科",
+    "executor": "影像科"
+  },
+  {
+    "patient_id": "PAT000102",
+    "order_id": "LAB202603300003",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-28T10:57:31.350664",
+    "updated_at": "2026-03-28T23:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000003",
+    "order_id": "MED202603300003",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-29T10:57:31.350664",
+    "updated_at": "2026-03-29T16:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000230",
+    "order_id": "IMG202603300031",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T18:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000026",
+    "order_id": "MED202603300026",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T20:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000224",
+    "order_id": "IMG202603300025",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-20T15:57:31.350664",
+    "updated_at": "2026-03-20T17:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000226",
+    "order_id": "IMG202603300027",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-22T15:57:31.350664",
+    "updated_at": "2026-03-25T00:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000204",
+    "order_id": "IMG202603300005",
+    "order_type": "IMAGING",
+    "order_status": "出报告",
+    "created_at": "2026-03-29T14:57:31.350664",
+    "updated_at": "2026-03-30T19:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000229",
+    "order_id": "IMG202603300030",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-25T18:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000126",
+    "order_id": "LAB202603300027",
+    "order_type": "LAB",
+    "order_status": "送检",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-27T08:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000112",
+    "order_id": "LAB202603300013",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-25T12:57:31.350664",
+    "updated_at": "2026-03-26T01:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000124",
+    "order_id": "LAB202603300025",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-24T15:57:31.350664",
+    "updated_at": "2026-03-25T08:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000014",
+    "order_id": "MED202603300014",
+    "order_type": "MEDICATION",
+    "order_status": "护士执行",
+    "created_at": "2026-03-28T06:57:31.350664",
+    "updated_at": "2026-03-28T18:57:31.350664",
+    "department": "骨科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000115",
+    "order_id": "LAB202603300016",
+    "order_type": "LAB",
+    "order_status": "病历记录",
+    "created_at": "2026-03-26T13:57:31.350664",
+    "updated_at": "2026-03-27T06:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000233",
+    "order_id": "IMG202603300034",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-25T22:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000034",
+    "order_id": "MED202603300034",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T16:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000225",
+    "order_id": "IMG202603300026",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-23T15:57:31.350664",
+    "updated_at": "2026-03-23T20:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000230",
+    "order_id": "IMG202603300031",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T21:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000113",
+    "order_id": "LAB202603300014",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-27T07:57:31.350664",
+    "updated_at": "2026-03-27T08:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000126",
+    "order_id": "LAB202603300027",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-27T06:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000138",
+    "order_id": "LAB202603300039",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T18:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000001",
+    "order_id": "MED202603300001",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-29T14:57:31.350664",
+    "updated_at": "2026-03-29T15:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000004",
+    "order_id": "MED202603300004",
+    "order_type": "MEDICATION",
+    "order_status": "护士执行",
+    "created_at": "2026-03-27T07:57:31.350664",
+    "updated_at": "2026-03-27T19:57:31.350664",
+    "department": "神经内科",
+    "executor": "手术室"
+  },
+  {
+    "patient_id": "PAT000203",
+    "order_id": "IMG202603300004",
+    "order_type": "IMAGING",
+    "order_status": "出报告",
+    "created_at": "2026-03-28T10:57:31.350664",
+    "updated_at": "2026-03-29T16:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000022",
+    "order_id": "MED202603300022",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-27T05:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000206",
+    "order_id": "IMG202603300007",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-25T09:57:31.350664",
+    "updated_at": "2026-03-25T17:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000111",
+    "order_id": "LAB202603300012",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-28T09:57:31.350664",
+    "updated_at": "2026-03-28T14:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000214",
+    "order_id": "IMG202603300015",
+    "order_type": "IMAGING",
+    "order_status": "出报告",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-29T16:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000031",
+    "order_id": "MED202603300031",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T16:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000102",
+    "order_id": "LAB202603300003",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-28T10:57:31.350664",
+    "updated_at": "2026-03-28T17:57:31.350664",
+    "department": "急诊科",
+    "executor": "检验科"
+  },
+  {
+    "patient_id": "PAT000126",
+    "order_id": "LAB202603300027",
+    "order_type": "LAB",
+    "order_status": "检验",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-27T12:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000213",
+    "order_id": "IMG202603300014",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-27T13:57:31.350664",
+    "updated_at": "2026-03-28T05:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000003",
+    "order_id": "MED202603300003",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-29T10:57:31.350664",
+    "updated_at": "2026-03-30T00:57:31.350664",
+    "department": "儿科",
+    "executor": "影像科"
+  },
+  {
+    "patient_id": "PAT000113",
+    "order_id": "LAB202603300014",
+    "order_type": "LAB",
+    "order_status": "送检",
+    "created_at": "2026-03-27T07:57:31.350664",
+    "updated_at": "2026-03-27T15:57:31.350664",
+    "department": "心内科",
+    "executor": "手术室"
+  },
+  {
+    "patient_id": "PAT000007",
+    "order_id": "MED202603300007",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-27T21:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000123",
+    "order_id": "LAB202603300024",
+    "order_type": "LAB",
+    "order_status": "送检",
+    "created_at": "2026-03-23T15:57:31.350664",
+    "updated_at": "2026-03-24T08:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000104",
+    "order_id": "LAB202603300005",
+    "order_type": "LAB",
+    "order_status": "送检",
+    "created_at": "2026-03-28T14:57:31.350664",
+    "updated_at": "2026-03-28T23:57:31.350664",
+    "department": "神经内科",
+    "executor": "护士站A"
+  },
+  {
+    "patient_id": "PAT000028",
+    "order_id": "MED202603300028",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-27T16:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000229",
+    "order_id": "IMG202603300030",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-25T21:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000103",
+    "order_id": "LAB202603300004",
+    "order_type": "LAB",
+    "order_status": "送检",
+    "created_at": "2026-03-26T05:57:31.350664",
+    "updated_at": "2026-03-26T13:57:31.350664",
+    "department": "消化内科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000207",
+    "order_id": "IMG202603300008",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-27T09:57:31.350664",
+    "updated_at": "2026-03-27T20:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000100",
+    "order_id": "LAB202603300001",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-25T05:57:31.350664",
+    "updated_at": "2026-03-25T06:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000006",
+    "order_id": "MED202603300006",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-26T09:57:31.350664",
+    "updated_at": "2026-03-26T19:57:31.350664",
+    "department": "骨科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000107",
+    "order_id": "LAB202603300008",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-27T10:57:31.350664",
+    "updated_at": "2026-03-27T17:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000013",
+    "order_id": "MED202603300013",
+    "order_type": "MEDICATION",
+    "order_status": "病历记录",
+    "created_at": "2026-03-29T10:57:31.350664",
+    "updated_at": "2026-03-30T04:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000208",
+    "order_id": "IMG202603300009",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-29T04:57:31.350664",
+    "updated_at": "2026-03-29T21:57:31.350664",
+    "department": "儿科",
+    "executor": "检验科"
+  },
+  {
+    "patient_id": "PAT000027",
+    "order_id": "MED202603300027",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T16:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000100",
+    "order_id": "LAB202603300001",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-25T05:57:31.350664",
+    "updated_at": "2026-03-25T12:57:31.350664",
+    "department": "神经内科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000231",
+    "order_id": "IMG202603300032",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T18:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000021",
+    "order_id": "MED202603300021",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-28T05:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000209",
+    "order_id": "IMG202603300010",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-28T14:57:31.350664",
+    "updated_at": "2026-03-28T17:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000211",
+    "order_id": "IMG202603300012",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-26T13:57:31.350664",
+    "updated_at": "2026-03-27T00:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000215",
+    "order_id": "IMG202603300016",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-27T13:57:31.350664",
+    "updated_at": "2026-03-28T06:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000022",
+    "order_id": "MED202603300022",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-27T07:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000010",
+    "order_id": "MED202603300010",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-26T05:57:31.350664",
+    "updated_at": "2026-03-26T08:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000227",
+    "order_id": "IMG202603300028",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T16:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000210",
+    "order_id": "IMG202603300011",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-26T12:57:31.350664",
+    "updated_at": "2026-03-26T22:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000130",
+    "order_id": "LAB202603300031",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T19:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000101",
+    "order_id": "LAB202603300002",
+    "order_type": "LAB",
+    "order_status": "审核报告",
+    "created_at": "2026-03-25T10:57:31.350664",
+    "updated_at": "2026-03-26T06:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000025",
+    "order_id": "MED202603300025",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-27T19:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000011",
+    "order_id": "MED202603300011",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-27T03:57:31.350664",
+    "updated_at": "2026-03-27T08:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000209",
+    "order_id": "IMG202603300010",
+    "order_type": "IMAGING",
+    "order_status": "病历记录",
+    "created_at": "2026-03-28T14:57:31.350664",
+    "updated_at": "2026-03-30T02:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000032",
+    "order_id": "MED202603300032",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T18:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000202",
+    "order_id": "IMG202603300003",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-25T14:57:31.350664",
+    "updated_at": "2026-03-26T06:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000231",
+    "order_id": "IMG202603300032",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T16:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000104",
+    "order_id": "LAB202603300005",
+    "order_type": "LAB",
+    "order_status": "病历记录",
+    "created_at": "2026-03-28T14:57:31.350664",
+    "updated_at": "2026-03-29T06:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000210",
+    "order_id": "IMG202603300011",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-26T12:57:31.350664",
+    "updated_at": "2026-03-27T02:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000203",
+    "order_id": "IMG202603300004",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-28T10:57:31.350664",
+    "updated_at": "2026-03-28T15:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000201",
+    "order_id": "IMG202603300002",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-27T08:57:31.350664",
+    "updated_at": "2026-03-27T14:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000113",
+    "order_id": "LAB202603300014",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-27T07:57:31.350664",
+    "updated_at": "2026-03-27T17:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000209",
+    "order_id": "IMG202603300010",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-28T14:57:31.350664",
+    "updated_at": "2026-03-29T14:57:31.350664",
+    "department": "妇产科",
+    "executor": "影像科"
+  },
+  {
+    "patient_id": "PAT000226",
+    "order_id": "IMG202603300027",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-22T15:57:31.350664",
+    "updated_at": "2026-03-23T00:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000124",
+    "order_id": "LAB202603300025",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-24T15:57:31.350664",
+    "updated_at": "2026-03-25T06:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000236",
+    "order_id": "IMG202603300037",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T16:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000027",
+    "order_id": "MED202603300027",
+    "order_type": "MEDICATION",
+    "order_status": "护士执行",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T22:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000211",
+    "order_id": "IMG202603300012",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-26T13:57:31.350664",
+    "updated_at": "2026-03-27T04:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000206",
+    "order_id": "IMG202603300007",
+    "order_type": "IMAGING",
+    "order_status": "出报告",
+    "created_at": "2026-03-25T09:57:31.350664",
+    "updated_at": "2026-03-26T12:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000236",
+    "order_id": "IMG202603300037",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T22:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000224",
+    "order_id": "IMG202603300025",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-20T15:57:31.350664",
+    "updated_at": "2026-03-20T20:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000122",
+    "order_id": "LAB202603300023",
+    "order_type": "LAB",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-23T15:57:31.350664",
+    "updated_at": "2026-03-23T18:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000125",
+    "order_id": "LAB202603300026",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-24T15:57:31.350664",
+    "updated_at": "2026-03-24T16:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000100",
+    "order_id": "LAB202603300001",
+    "order_type": "LAB",
+    "order_status": "审核报告",
+    "created_at": "2026-03-25T05:57:31.350664",
+    "updated_at": "2026-03-25T22:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000123",
+    "order_id": "LAB202603300024",
+    "order_type": "LAB",
+    "order_status": "检验",
+    "created_at": "2026-03-23T15:57:31.350664",
+    "updated_at": "2026-03-24T13:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000114",
+    "order_id": "LAB202603300015",
+    "order_type": "LAB",
+    "order_status": "送检",
+    "created_at": "2026-03-28T07:57:31.350664",
+    "updated_at": "2026-03-28T19:57:31.350664",
+    "department": "骨科",
+    "executor": "检验科"
+  },
+  {
+    "patient_id": "PAT000105",
+    "order_id": "LAB202603300006",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-26T14:57:31.350664",
+    "updated_at": "2026-03-27T03:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000012",
+    "order_id": "MED202603300012",
+    "order_type": "MEDICATION",
+    "order_status": "病历记录",
+    "created_at": "2026-03-27T14:57:31.350664",
+    "updated_at": "2026-03-28T02:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000206",
+    "order_id": "IMG202603300007",
+    "order_type": "IMAGING",
+    "order_status": "病历记录",
+    "created_at": "2026-03-25T09:57:31.350664",
+    "updated_at": "2026-03-26T15:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000237",
+    "order_id": "IMG202603300038",
+    "order_type": "IMAGING",
+    "order_status": "预约",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T22:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000138",
+    "order_id": "LAB202603300039",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T19:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000126",
+    "order_id": "LAB202603300027",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-27T11:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000212",
+    "order_id": "IMG202603300013",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-29T12:57:31.350664",
+    "updated_at": "2026-03-29T18:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000114",
+    "order_id": "LAB202603300015",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-28T07:57:31.350664",
+    "updated_at": "2026-03-28T17:57:31.350664",
+    "department": "骨科",
+    "executor": "手术室"
+  },
+  {
+    "patient_id": "PAT000115",
+    "order_id": "LAB202603300016",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-26T13:57:31.350664",
+    "updated_at": "2026-03-27T00:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000216",
+    "order_id": "IMG202603300017",
+    "order_type": "IMAGING",
+    "order_status": "病历记录",
+    "created_at": "2026-03-29T12:57:31.350664",
+    "updated_at": "2026-03-30T22:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000025",
+    "order_id": "MED202603300025",
+    "order_type": "MEDICATION",
+    "order_status": "护士执行",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-27T21:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000207",
+    "order_id": "IMG202603300008",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-27T09:57:31.350664",
+    "updated_at": "2026-03-27T13:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000034",
+    "order_id": "MED202603300034",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T22:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000202",
+    "order_id": "IMG202603300003",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-25T14:57:31.350664",
+    "updated_at": "2026-03-26T12:57:31.350664",
+    "department": "妇产科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000025",
+    "order_id": "MED202603300025",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-27T16:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000116",
+    "order_id": "LAB202603300017",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-29T09:57:31.350664",
+    "updated_at": "2026-03-29T15:57:31.350664",
+    "department": "神经内科",
+    "executor": "检验科"
+  },
+  {
+    "patient_id": "PAT000019",
+    "order_id": "MED202603300019",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-25T17:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000009",
+    "order_id": "MED202603300009",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-25T15:57:31.350664",
+    "updated_at": "2026-03-26T02:57:31.350664",
+    "department": "神经内科",
+    "executor": "手术室"
+  },
+  {
+    "patient_id": "PAT000028",
+    "order_id": "MED202603300028",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-27T22:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000208",
+    "order_id": "IMG202603300009",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-29T04:57:31.350664",
+    "updated_at": "2026-03-29T15:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000213",
+    "order_id": "IMG202603300014",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-27T13:57:31.350664",
+    "updated_at": "2026-03-27T17:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000033",
+    "order_id": "MED202603300033",
+    "order_type": "MEDICATION",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T16:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000031",
+    "order_id": "MED202603300031",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-29T15:57:31.350664",
+    "updated_at": "2026-03-29T21:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000103",
+    "order_id": "LAB202603300004",
+    "order_type": "LAB",
+    "order_status": "病历记录",
+    "created_at": "2026-03-26T05:57:31.350664",
+    "updated_at": "2026-03-27T01:57:31.350664",
+    "department": "消化内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000016",
+    "order_id": "MED202603300016",
+    "order_type": "MEDICATION",
+    "order_status": "病历记录",
+    "created_at": "2026-03-25T03:57:31.350664",
+    "updated_at": "2026-03-25T18:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000210",
+    "order_id": "IMG202603300011",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-26T12:57:31.350664",
+    "updated_at": "2026-03-27T04:57:31.350664",
+    "department": "消化内科",
+    "executor": "手术室"
+  },
+  {
+    "patient_id": "PAT000113",
+    "order_id": "LAB202603300014",
+    "order_type": "LAB",
+    "order_status": "病历记录",
+    "created_at": "2026-03-27T07:57:31.350664",
+    "updated_at": "2026-03-27T22:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000112",
+    "order_id": "LAB202603300013",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-25T12:57:31.350664",
+    "updated_at": "2026-03-25T13:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000234",
+    "order_id": "IMG202603300035",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-29T04:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000203",
+    "order_id": "IMG202603300004",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-28T10:57:31.350664",
+    "updated_at": "2026-03-29T12:57:31.350664",
+    "department": "骨科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000116",
+    "order_id": "LAB202603300017",
+    "order_type": "LAB",
+    "order_status": "检验",
+    "created_at": "2026-03-29T09:57:31.350664",
+    "updated_at": "2026-03-29T19:57:31.350664",
+    "department": "神经内科",
+    "executor": "影像科"
+  },
+  {
+    "patient_id": "PAT000128",
+    "order_id": "LAB202603300029",
+    "order_type": "LAB",
+    "order_status": "实验室接收",
+    "created_at": "2026-03-26T15:57:31.350664",
+    "updated_at": "2026-03-26T22:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000214",
+    "order_id": "IMG202603300015",
+    "order_type": "IMAGING",
+    "order_status": "病历记录",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-29T21:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000102",
+    "order_id": "LAB202603300003",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-28T10:57:31.350664",
+    "updated_at": "2026-03-28T13:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000212",
+    "order_id": "IMG202603300013",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-29T12:57:31.350664",
+    "updated_at": "2026-03-29T23:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000200",
+    "order_id": "IMG202603300001",
+    "order_type": "IMAGING",
+    "order_status": "出报告",
+    "created_at": "2026-03-25T05:57:31.350664",
+    "updated_at": "2026-03-26T05:57:31.350664",
+    "department": "儿科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000115",
+    "order_id": "LAB202603300016",
+    "order_type": "LAB",
+    "order_status": "审核报告",
+    "created_at": "2026-03-26T13:57:31.350664",
+    "updated_at": "2026-03-27T03:57:31.350664",
+    "department": "骨科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000213",
+    "order_id": "IMG202603300014",
+    "order_type": "IMAGING",
+    "order_status": "检查执行",
+    "created_at": "2026-03-27T13:57:31.350664",
+    "updated_at": "2026-03-28T13:57:31.350664",
+    "department": "急诊科",
+    "executor": "护士站B"
+  },
+  {
+    "patient_id": "PAT000108",
+    "order_id": "LAB202603300009",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-27T03:57:31.350664",
+    "updated_at": "2026-03-27T07:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000024",
+    "order_id": "MED202603300024",
+    "order_type": "MEDICATION",
+    "order_status": "药房发药",
+    "created_at": "2026-03-27T15:57:31.350664",
+    "updated_at": "2026-03-27T21:57:31.350664",
+    "department": "呼吸内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000111",
+    "order_id": "LAB202603300012",
+    "order_type": "LAB",
+    "order_status": "审核报告",
+    "created_at": "2026-03-28T09:57:31.350664",
+    "updated_at": "2026-03-29T03:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000202",
+    "order_id": "IMG202603300003",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_审核",
+    "created_at": "2026-03-25T14:57:31.350664",
+    "updated_at": "2026-03-25T22:57:31.350664",
+    "department": "妇产科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000125",
+    "order_id": "LAB202603300026",
+    "order_type": "LAB",
+    "order_status": "检验",
+    "created_at": "2026-03-24T15:57:31.350664",
+    "updated_at": "2026-03-25T13:57:31.350664",
+    "department": "心内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000011",
+    "order_id": "MED202603300011",
+    "order_type": "MEDICATION",
+    "order_status": "护士执行",
+    "created_at": "2026-03-27T03:57:31.350664",
+    "updated_at": "2026-03-27T12:57:31.350664",
+    "department": "儿科",
+    "executor": "影像科"
+  },
+  {
+    "patient_id": "PAT000214",
+    "order_id": "IMG202603300015",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-28T15:57:31.350664",
+    "updated_at": "2026-03-28T19:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000115",
+    "order_id": "LAB202603300016",
+    "order_type": "LAB",
+    "order_status": "采样",
+    "created_at": "2026-03-26T13:57:31.350664",
+    "updated_at": "2026-03-26T21:57:31.350664",
+    "department": "骨科",
+    "executor": "药房"
+  },
+  {
+    "patient_id": "PAT000104",
+    "order_id": "LAB202603300005",
+    "order_type": "LAB",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-28T14:57:31.350664",
+    "updated_at": "2026-03-28T18:57:31.350664",
+    "department": "神经内科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000226",
+    "order_id": "IMG202603300027",
+    "order_type": "IMAGING",
+    "order_status": "ORDER_CREATED",
+    "created_at": "2026-03-22T15:57:31.350664",
+    "updated_at": "2026-03-22T17:57:31.350664",
+    "department": "急诊科",
+    "executor": null
+  },
+  {
+    "patient_id": "PAT000010",
+    "order_id": "MED202603300010",
+    "order_type": "MEDICATION",
+    "order_status": "药房配药",
+    "created_at": "2026-03-26T05:57:31.350664",
+    "updated_at": "2026-03-26T11:57:31.350664",
+    "department": "神经内科",
+    "executor": "手术室"
+  }
+]
